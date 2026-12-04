@@ -2480,6 +2480,218 @@
     ]
   },
   {
+    "code": "600409",
+    "name": "三友化工",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "1.86",
+    "sqScale": "0.90",
+    "holders": [
+      {
+        "id": "T000052470",
+        "name": "全国社保基金一一八组合",
+        "scale": "1.86",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "605050",
+    "name": "福然德",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "0.96",
+    "sqScale": "0.00",
+    "holders": [
+      {
+        "id": "Q120D3F81F",
+        "name": "招商基金管理有限公司-社保基金1903组合",
+        "scale": "0.96",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "603889",
+    "name": "新澳股份",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "0.95",
+    "sqScale": "0.00",
+    "holders": [
+      {
+        "id": "Q120D3F81F",
+        "name": "招商基金管理有限公司-社保基金1903组合",
+        "scale": "0.95",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "601966",
+    "name": "玲珑轮胎",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "0.93",
+    "sqScale": "0.00",
+    "holders": [
+      {
+        "id": "T000070902",
+        "name": "全国社保基金四一三组合",
+        "scale": "0.93",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "600031",
+    "name": "三一重工",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "2.39",
+    "sqScale": "1.47",
+    "holders": [
+      {
+        "id": "T000025532",
+        "name": "全国社保基金一零三组合",
+        "scale": "1.30",
+        "tag": "社保"
+      },
+      {
+        "id": "T000053099",
+        "name": "全国社保基金一一四组合",
+        "scale": "1.09",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "300868",
+    "name": "杰美特",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "0.90",
+    "sqScale": "0.00",
+    "holders": [
+      {
+        "id": "T004899137",
+        "name": "华夏基金管理有限公司-社保基金四二二组合",
+        "scale": "0.90",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "600270",
+    "name": "外运发展",
+    "report": "18年三季报",
+    "sb": null,
+    "ylj": null,
+    "hj": "汇金",
+    "zj": "证金",
+    "wts": null,
+    "scale": "2.38",
+    "sqScale": "1.48",
+    "holders": [
+      {
+        "id": "T000280241",
+        "name": "中央汇金资产管理有限责任公司",
+        "scale": "1.48",
+        "tag": "汇金"
+      },
+      {
+        "id": "T000073058",
+        "name": "中国证券金融股份有限公司",
+        "scale": "0.90",
+        "tag": "证金"
+      }
+    ]
+  },
+  {
+    "code": "600551",
+    "name": "时代出版",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "0.89",
+    "sqScale": "0.00",
+    "holders": [
+      {
+        "id": "Q120D3F81F",
+        "name": "招商基金管理有限公司-社保基金1903组合",
+        "scale": "0.89",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "605369",
+    "name": "拱东医疗",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "2.12",
+    "sqScale": "1.24",
+    "holders": [
+      {
+        "id": "Q125F1E013",
+        "name": "国泰基金管理有限公司-社保基金2103组合",
+        "scale": "2.12",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "600631",
+    "name": "百联股份",
+    "report": "11年中报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "0.88",
+    "sqScale": "0.00",
+    "holders": [
+      {
+        "id": "00079977",
+        "name": "全国社保基金一零八组合",
+        "scale": "0.88",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
     "code": "601168",
     "name": "西部矿业",
     "report": "26年三季报",
@@ -6029,6 +6241,230 @@
         "id": "Q120D3F81F",
         "name": "招商基金管理有限公司-社保基金1903组合",
         "scale": "1.14",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "000937",
+    "name": "冀中能源",
+    "report": "26年三季报",
+    "sb": null,
+    "ylj": "养老金",
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "0.27",
+    "sqScale": "0.00",
+    "holders": [
+      {
+        "id": "T004898900",
+        "name": "基本养老保险基金一二零二组合",
+        "scale": "0.27",
+        "tag": "养老金"
+      }
+    ]
+  },
+  {
+    "code": "601233",
+    "name": "桐昆股份",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": "养老金",
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "2.35",
+    "sqScale": "2.08",
+    "holders": [
+      {
+        "id": "T000070012",
+        "name": "全国社保基金四一八组合",
+        "scale": "0.91",
+        "tag": "社保"
+      },
+      {
+        "id": "Q131BD96FC",
+        "name": "基本养老保险基金二零零九组合",
+        "scale": "0.85",
+        "tag": "养老金"
+      },
+      {
+        "id": "T000055236",
+        "name": "全国社保基金一一五组合",
+        "scale": "0.59",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "300664",
+    "name": "鹏鹞环保",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "0.27",
+    "sqScale": "0.00",
+    "holders": [
+      {
+        "id": "Q120D3F81F",
+        "name": "招商基金管理有限公司-社保基金1903组合",
+        "scale": "0.27",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "002460",
+    "name": "赣锋锂业",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "0.27",
+    "sqScale": "0.00",
+    "holders": [
+      {
+        "id": "T000074490",
+        "name": "全国社保基金四一二组合",
+        "scale": "0.27",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "600395",
+    "name": "盘江股份",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "1.28",
+    "sqScale": "1.02",
+    "holders": [
+      {
+        "id": "T000070902",
+        "name": "全国社保基金四一三组合",
+        "scale": "1.28",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "002035",
+    "name": "华帝股份",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "1.23",
+    "sqScale": "0.98",
+    "holders": [
+      {
+        "id": "Q120D3F81F",
+        "name": "招商基金管理有限公司-社保基金1903组合",
+        "scale": "1.23",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "600390",
+    "name": "五矿资本",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "0.25",
+    "sqScale": "0.00",
+    "holders": [
+      {
+        "id": "Q01B3907D1",
+        "name": "汇添富基金管理股份有限公司-社保基金一五零二组合",
+        "scale": "0.25",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "600230",
+    "name": "沧州大化",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "0.59",
+    "sqScale": "0.35",
+    "holders": [
+      {
+        "id": "T000053099",
+        "name": "全国社保基金一一四组合",
+        "scale": "0.59",
+        "tag": "社保"
+      }
+    ]
+  },
+  {
+    "code": "002143",
+    "name": "印纪退",
+    "report": "19年三季报",
+    "sb": null,
+    "ylj": null,
+    "hj": null,
+    "zj": "证金",
+    "wts": null,
+    "scale": "0.70",
+    "sqScale": "0.47",
+    "holders": [
+      {
+        "id": "T000265255",
+        "name": "银华基金-农业银行-银华中证金融资产管理计划",
+        "scale": "0.24",
+        "tag": "证金"
+      },
+      {
+        "id": "T000265248",
+        "name": "中欧基金-农业银行-中欧中证金融资产管理计划",
+        "scale": "0.23",
+        "tag": "证金"
+      },
+      {
+        "id": "T000265250",
+        "name": "大成基金-农业银行-大成中证金融资产管理计划",
+        "scale": "0.23",
+        "tag": "证金"
+      }
+    ]
+  },
+  {
+    "code": "600873",
+    "name": "梅花生物",
+    "report": "26年三季报",
+    "sb": "社保",
+    "ylj": null,
+    "hj": null,
+    "zj": null,
+    "wts": null,
+    "scale": "1.57",
+    "sqScale": "1.34",
+    "holders": [
+      {
+        "id": "T000047353",
+        "name": "全国社保基金四零六组合",
+        "scale": "1.57",
         "tag": "社保"
       }
     ]
